@@ -1,0 +1,343 @@
+messages:
+  noDebug: "&cDebug mode is not enabled."
+  noPermission: "&cYou don't have permission to do this."
+  reloaded: "&aPlugin reloaded correctly."
+  onlyPlayer: "&cThis command can only be used by players."
+  noLogs: "&cNo logs found."
+  noMoreLogs: "&cNo more logs found."
+  noActiveRestoreSession: "&cNo active restore session found."
+  invalidLog: "&cThis log is invalid, please use /spt restore r:<radius> #session again."
+  noPlayer: "&cYour data is not loaded yet."
+  loadingLookup: "&aLoading logs..."
+  pagesNav: "&dPages "
+  clickPage: "&7Click to go page &f(<page>)"
+  purging: "&aPurging logs... You will be notified when it's done."
+  purgedFinish: "&fPurged logs correctly in &d<time>&fms."
+  waitingForLookup: "&cPlease wait for the lookup to finish."
+  noInspectLogs: "&6StellarProtect &cNo logs found for &7(<location>)&c."
+  debugSave: "&aDebug save mode set to &7<state>"
+  debugLog: "&aDebug log mode set to &7<state>"
+  debugExtras: "&aDebug extras mode set to &7<state>"
+  specifyRadius: "&cYou don't have radius specified, using default radius (10)."
+  error: "&cA error occurred while processing this command. Report in discord."
+  offlinePlayer: "&cPlayer &7<player> &cis offline or doesn't exist."
+  undo:
+    preview: "&aPreview: §e<progress>% §7(§e<now>/§e<total>§7) §eUse §e/spt restore confirm §eto apply the changes."
+    preview-verbose: "&aVerbose Preview: §e<progress>% §7(§e<now>/§e<total>§7) §7- Detailed info shown above. §eUse §e/spt restore confirm §eto apply."
+    progress: "&bProgress: §e<progress>% §7(§e<now>/§e<total>§7)"
+    progress-verbose: "&bVerbose Progress: §e<progress>% §7(§e<now>/§e<total>§7) §7- Block details shown above."
+    error: "&cError section <section>: <error>"
+    success: "&aRollback completed! §e<total>§a logs processed."
+    success-verbose: "&aVerbose Rollback completed! §e<total>§a logs processed with detailed output."
+    success-silent: "&aRollback completed silently! §e<total>§a logs processed."
+    start: "&aStarting rollback of §e<total>§a logs in batches of §e<batch>§a..."
+    start-verbose: "&aStarting verbose rollback of §e<total>§a logs in batches of §e<batch>§a... (detailed mode enabled)"
+    start-silent: "&7Rollback started silently..."
+    sessions:
+      title: "&6=== Undo Sessions ==="
+      subtitle: "&7Click in the buttons to manage individual logs."
+      restore: |-
+        &aRestore action
+        &7Click to restore the action.
+      undo: |-
+        &cUndo action
+        &7Click to revert the action.
+      restoreall: "&8[&6Restore All&8]"
+      next: " &8[&eNext Page&8]"
+      exit: " &8[&cExit&8]"
+      restoreall-tip: |-
+        &7Restore all actions
+        &7Restore all visible logs in this session.
+      next-tip: |-
+        &7Next page
+        &7View the next logs.
+      exit-tip: |-
+        &7Exit
+        &7Close the session.
+      restored: "&aLog restored successfully!"
+      undone: "&cLog undone successfully!"
+      amount-restored: "&a<amount> logs restored successfully!"
+      block_break: |-
+        &7<time> &8| &d<player>&f break &8| &d(<data>)
+      block_place: |-
+        &7<time> &8| &d<player>&f place &8| &d(<data>)
+      block_spread: |-
+        &7<time> &8| &d<player>&f spread &8| &d(<data>)
+      inventory_transaction: |-
+        &7<time> &8| &d<player>&f inventory transaction &8| &a[View]
+      bucket_empty: |-
+        &7<time> &8| &d<player>&f bucket empty &8| &d(<data>)
+      bucket_fill: |-
+        &7<time> &8| &d<player>&f bucket fill &8| &d(<data>)
+  sessions:
+    title: "&6=== Restore Sessions ==="
+    subtitle: "&7Click in the buttons to manage individual logs."
+    restore: |-
+      &aRestore action
+      &7Click to restore the action.
+    undo: |-
+      &cUndo action
+      &7Click to revert the action.
+    restoreall: "&8[&6Restore All&8]"
+    next: " &8[&eNext Page&8]"
+    exit: " &8[&cExit&8]"
+    restoreall-tip: |-
+      &7Restore all actions
+      &7Restore all visible logs in this session.
+    next-tip: |-
+      &7Next page
+      &7View the next logs.
+    exit-tip: |-
+      &7Exit
+      &7Close the session.
+    restored: "&aLog restored successfully!"
+    undone: "&cLog undone successfully!"
+    amount-restored: "&a<amount> logs restored successfully!"
+    block_break: |-
+      &7<time> &8| &d<player>&f break &8| &d(<data>)
+    block_place: |-
+      &7<time> &8| &d<player>&f place &8| &d(<data>)
+    block_spread: |-
+      &7<time> &8| &d<player>&f spread &8| &d(<data>)
+    inventory_transaction: |-
+      &7<time> &8| &d<player>&f inventory transaction &8| &a[View]
+    bucket_empty: |-
+      &7<time> &8| &d<player>&f bucket empty &8| &d(<data>)
+    bucket_fill: |-
+      &7<time> &8| &d<player>&f bucket fill &8| &d(<data>)
+
+  rollback:
+    preview: "&aPreview: §e<progress>% §7(§e<now>/§e<total>§7) §eUse §e/spt restore confirm §eto apply the changes."
+    preview-verbose: "&aVerbose Preview: §e<progress>% §7(§e<now>/§e<total>§7) §7- Detailed info shown above. §eUse §e/spt restore confirm §eto apply."
+    progress: "&bProgress: §e<progress>% §7(§e<now>/§e<total>§7)"
+    progress-verbose: "&bVerbose Progress: §e<progress>% §7(§e<now>/§e<total>§7) §7- Block details shown above."
+    error: "&cError section <section>: <error>"
+    success: "&aRollback completed! §e<total>§a logs processed."
+    success-verbose: "&aVerbose Rollback completed! §e<total>§a logs processed with detailed output."
+    success-silent: "&aRollback completed silently! §e<total>§a logs processed."
+    start: "&aStarting rollback of §e<total>§a logs in batches of §e<batch>§a..."
+    start-verbose: "&aStarting verbose rollback of §e<total>§a logs in batches of §e<batch>§a... (detailed mode enabled)"
+    start-silent: "&7Rollback started silently..."
+
+  inventoryRollback:
+    sessionStarted: "&aInventory rollback mode activated! Click on a container to restore its contents."
+    invalidBlock: "&cThis block doesn't have an inventory."
+    noTransactions: "&cNo inventory transactions found for this container."
+    success: "&aInventory successfully restored!"
+    cannotBreak: "&cYou cannot break blocks while in inventory rollback mode."
+    noActiveSession: "&cYou don't have an active inventory rollback session."
+    modeEnabled: "&aInventory rollback mode enabled."
+    modeDisabled: "&cInventory rollback mode disabled."
+    sessionStopped: "&cInventory rollback session stopped."
+
+  help:
+    headerTop: '&7&m+---------------------------------------+'
+    title: '&8[!] &cStellarProtect &8[!]'
+    headerBottom: '&7&m+---------------------------------------+'
+
+    reload: '&e/spt reload &7- &fReload the plugin.'
+    help: '&e/spt help &7- &fShow this help.'
+    version: '&e/spt version &7- &fShow the plugin version.'
+    inspect: '&e/spt inspect &7- &fEnable/disable inspection mode.'
+    lookup: '&e/spt lookup p:<page> t:<time> r:<radius> &7- &fSearch for logs in a radius.'
+    restore: '&e/spt restore p:<page> t:<time> r:<radius> &7- &fRestore logs in a radius.'
+    undo: '&e/spt undo t:<time> r:<radius> &7- &fUndo logs in a radius.'
+    invrollback: '&e/spt invrollback t:<time> r:<radius> &7- &fStart an inventory rollback session.'
+    irs: '&e/spt irs &7- &fControls active rollback session.'
+    purge: '&e/spt purge p:<page> t:<time> r:<radius> &7- &fPurge logs in a radius.'
+    debug: '&e/spt debug save|log|extras &7- &fEnable/disable debug mode.'
+    memory: '&e/spt memory &7- &fShow memory analysis.'
+
+  memory:
+    title: "&7----- &6StellarProtect &8| &dMemory Analysis &7-----"
+    footprint: "&7Memory footprint:"
+    total: "&7Size:"
+    summary:
+      title: "&7===== &6Total summary &7====="
+      totalMemory: "&7Total memory used: &f"
+      objectsAnalyzed: "&7Objects analyzed: &f"
+    itemTemplates: "&d▸ &cItemsManager Templates"
+    cachedLogsByCategory: "&d▸ &cLoggerCache &7- &fCachedLogsByCategory"
+    unSavedLogsByCategory: "&d▸ &cLoggerCache &7- &fUnSavedLogsByCategory"
+    placedBlockLogs: "&d▸ &cLoggerCache &7- &fPlacedBlockLogs"
+    playerRecentActions: "&d▸ &cLoggerCache &7- &fPlayerRecentActions"
+    queryCache: "&d▸ &cLoggerCache &7- &fQueryCache"
+  actions:
+    lookup: "&7----- &6StellarProtect &8| &6Lookup &7-----"
+    location: "&7&l      ˄   &7(<location>) &7&l   ˄"
+    locationFormat: "x<x>/y<y>/z<z>/<world>"
+    transactions_title: "&7+ &6StellarProtect &8| &7(<location>) &8| &6Items &7+"
+    added_item: "&7<time> &8| &a<player>&f added &8| &d<data> &7(x<amount>)"
+    removed_item: "&7<time> &8| &c<player>&f removed &8| &d<data> &7(x<amount>)"
+    growAge: "&6Age <age>"
+    block_break: |-
+      &7<time> &8| &d<player>&f break &8| &d(<data>)
+    block_place: |-
+      &7<time> &8| &d<player>&f place &8| &d(<data>)
+    block_use: |-
+      &7<time> &8| &d<player>&f use &8| &d(<data>)
+    drop_item: |-
+      &7<time> &8| &d<player>&f drop &8| &d(<data>) &8| &a[View]
+    pickup_item: |-
+      &7<time> &8| &d<player>&f pickup &8| &d(<data>) &8| &a[View]
+    furnace_place: |-
+      &7<time> &8| &d<player>&f furnace place &8| &d(<data>)
+    furnace_extract: |-
+      &7<time> &8| &d<player>&f furnace extract &8| &d(<data>)
+    craft: |-
+      &7<time> &8| &d<player>&f craft &8| &d(<data>)
+    crop_grow: |-
+      &7<time> &8| &d<player>&f grow &8| &6(<data>)
+    kill_entity: |-
+      &7<time> &8| &d<player>&f kill &8| &d(<data>)
+    interact: |-
+      &7<time> &8| &d<player>&f interact &8| &d(<data>)
+    tame: |-
+      &7<time> &8| &d<player>&f tame &8| &d(<data>)
+    breed: |-
+      &7<time> &8| &d<player>&f breed &8| &d(<data>)
+    chat: |-
+      &7<time> &8| &d<player>&f chat &8| &d(<data>)
+    command: |-
+      &7<time> &8| &d<player>&f command &8| &d(<data>)
+    bucket_empty: |-
+      &7<time> &8| &d<player>&f bucket empty &8| &d(<data>)
+    bucket_fill: |-
+      &7<time> &8| &d<player>&f bucket fill &8| &d(<data>)
+    use: |-
+      &7<time> &8| &d<player>&f use &8| &d(<data>)
+    sign_change: |-
+      &7<time> &8| &d<player>&f sign change &8| &d[View]
+    login_session: |-
+      &7<time> &8| &d<player>&f logged.
+    logout_session: |-
+      &7<time> &8| &d<player>&f logout. &8| &a[View]
+    inventory_transaction: |-
+      &7<time> &8| &d<player>&f inventory transaction &8| &a[View]
+    shoot: |-
+      &7<time> &8| &d<player>&f shoot &8| &d(<data>)
+    success_shoot: |-
+      &7<time> &8| &d<player>&f success shoot to &d<shoot> &8| &d(<data>)
+    mount: |-
+      &7<time> &8| &d<player>&f mount &8| &d(<data>)
+    dismount: |-
+      &7<time> &8| &d<player>&f dismount &8| &d(<data>)
+    leash: |-
+      &7<time> &8| &d<player>&f leash &8| &d(<data>)
+    unleash: |-
+      &7<time> &8| &d<player>&f unleash &8| &d(<data>)
+    hanging: |-
+      &7<time> &8| &d<player>&f remove &8| &d(<data>)
+    teleport: |-
+      &7<time> &8| &d<player>&f teleport &8| &d(<data>)
+    consume: |-
+      &7<time> &8| &d<player>&f consume &8| &d(<data>)
+    game_mode: |-
+      &7<time> &8| &d<player>&f game mode &8| &a[View]
+    smith: |-
+      &7<time> &8| &d<player>&f smith &8| &d(<data>)
+    totem: |-
+      &7<time> &8| &d<player>&f totem &8| &d(<data>)
+    death: |-
+      &7<time> &8| &d<player>&f died &8| &d(<data>)
+    add_xp: |-
+      &7<time> &8| &d<player>&f xp &8| &a+<amount>
+    remove_xp: |-
+      &7<time> &8| &d<player>&f xp &8| &c-<amount>
+    vault_income: |-
+      &7<time> &8| &d<player>&f money &8| &a$+<amount>
+    vault_outcome: |-
+      &7<time> &8| &d<player>&f money &8| &c$-<amount>
+    shop_gui: |-
+      &7<time> &8| &d<player>&f shop gui &8| &d(<data>)
+    place_item: |-
+      &7<time> &8| &d<player>&f place item &8| &d(<data>) &a[View]
+    remove_item: |-
+      &7<time> &8| &d<player>&f remove item &8| &d(<data>) &a[View]
+    furniture_break: |-
+      &7<time> &8| &d<player>&f furniture break &8| &d(<data>)
+    furniture_place: |-
+      &7<time> &8| &d<player>&f furniture place &8| &d(<data>)
+    x_kit_give: |-
+      &7<time> &8| &d<player>&f received kit &8| &d(<data>)
+    x_kit_claim: |-
+      &7<time> &8| &d<player>&f claimed kit &8| &d(<data>)
+    tree_grow: |-
+      &7<time> &8| &d<player>&f tree grow &8| &6(<data>)
+    block_spread: |-
+      &7<time> &8| &d<player>&f spread &8| &d(<data>)
+    armor_stand_manipulate: |-
+      &7<time> &8| &d<player>&f armorstand &8| &d(<data>) &7| &a[View]
+  tooltips:
+    armor_stand_manipulate: "&fClick to see changes!"
+    item_details:
+      displayName:
+        - "&7"
+        - "&d<displayName>"
+      lore:
+        - "&7"
+        - "<lore>"
+      lore_format: "&7- &f<line>"
+      enchants:
+        - "&7"
+        - "&7Enchants:"
+        - "<enchants>"
+      enchant_format: "&7- &f<name> &8| &d<level>"
+      body:
+        - "&7Cantidad: &dx<amount>"
+        - "<display_name>"
+        - "<lore>"
+        - "<enchants>"
+        - "&7"
+        - "&eClick to view item."
+    transactions_inventory:
+      added:
+        - "&aAdded:"
+        - "<added>"
+      removed:
+        - "&cRemoved:"
+        - "<removed>"
+      body:
+        - "<added>"
+        - "<removed>"
+        - "&7"
+        - "&eClick to view inventory."
+    place_item: |-
+      &d<data> &7(x<amount>)
+    remove_item: |-
+      &d<data> &7(x<amount>)
+    logout_session: |-
+      &fLogged time: &d<time>
+    sign_change: |-
+      &7Changed lines:
+      &d1.- &f<line1>
+      &d2.- &f<line2>
+      &d3.- &f<line3>
+      &d4.- &f<line4>
+    game_mode: |-
+      &fLast game mode: &d<lastGameMode>
+      &fNew game mode: &d<newGameMode>
+    no_changes: "&cNo item changes."
+    added_item: "&d<data> &7(x<amount>)"
+    removed_item: "&d<data> &7(x<amount>)"
+  inspect:
+    enable: "&aYou have enabled inspect mode."
+    disable: "&cYou have disabled inspect mode."
+game_modes:
+  0: "Survival"
+  1: "Creative"
+  2: "Adventure"
+  3: "Spectator"
+menus:
+  view_stand:
+    title: "Armor Stand Item"
+    new_item:
+      nameItem: "&aNew Item"
+      loreItem: |-
+        &7➤➤➤
+    old_item:
+      nameItem: "&cOld Item"
+      loreItem: |-
+        &7➤➤➤
+    none:
+      nameItem: "&cNo Item"

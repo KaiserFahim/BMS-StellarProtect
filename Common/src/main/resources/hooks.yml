@@ -1,0 +1,15 @@
+hooks:
+  shop_gui:
+    enabled: true
+  nexo:
+    enabled: true
+  xplayerkits:
+    enabled: true
+  itemsAdder:
+    enabled: true
+  worldedit:
+    enabled: true
+  treecuter:
+    enabled: true
+  placeholderapi:
+    enabled: true

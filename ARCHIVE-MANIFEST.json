@@ -1,0 +1,10 @@
+{
+  "name": "StellarProtect",
+  "repo": "BMS-StellarProtect",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\StellarProtect",
+  "upstream_remote": "https://github.com/KaiserFahim/StellarProtect.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
